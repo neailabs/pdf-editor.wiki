@@ -21,20 +21,20 @@ Download the latest release from [here](https://github.com/neailabs/pdf-editor/r
     * Xcode Command Line Tools, tar, git, zip, unzip, curl, and pkg-config. It is recommended to install these dependencies via Homebrew, such as via a terminal command: 
     `brew install zip unzip curl pkgconfig.`
 
-    * [VCPKG](https://vcpkg.io/en/getting-started.html)
-    `git clone https://github.com/Microsoft/vcpkg.git
-    ./vcpkg/bootstrap-vcpkg.sh -disableMetrics
-    VCPKG_ROOT=$(pwd)/vcpkg`
+    * [VCPKG](https://vcpkg.io/en/getting-started.html)<br>
+    `git clone https://github.com/Microsoft/vcpkg.git`<br>
+    `./vcpkg/bootstrap-vcpkg.sh -disableMetrics`<br>
+    `VCPKG_ROOT=$(pwd)/vcpkg`
 
 
-3. # Configure for Apple Silicon
-  `cmake -B build -S . \`
-  `-DPDF4QT_INSTALL_QT_DEPENDENCIES=0 \`
-  `-DCMAKE_TOOLCHAIN_FILE=$VCPKG_ROOT/scripts/buildsystems/vcpkg.cmake \`
-  `-DCMAKE_INSTALL_PREFIX='/usr/local' \`
-  `-DCMAKE_BUILD_TYPE=Release \`
-  `-DCMAKE_OSX_ARCHITECTURES=arm64 \`
+3. # Configure for Apple Silicon<br>
+  `cmake -B build -S . \`<br>
+  `-DPDF4QT_INSTALL_QT_DEPENDENCIES=0 \`<br>
+  `-DCMAKE_TOOLCHAIN_FILE=$VCPKG_ROOT/scripts/buildsystems/vcpkg.cmake \`<br>
+  `-DCMAKE_INSTALL_PREFIX='/usr/local' \`<br>
+  `-DCMAKE_BUILD_TYPE=Release \`<br>
+  `-DCMAKE_OSX_ARCHITECTURES=arm64 \`<br>
   `-DVCPKG_TARGET_TRIPLET=arm64-osx`
 
-4. # Build and install
+4. # Build and install<br>
    `cmake --build build`
