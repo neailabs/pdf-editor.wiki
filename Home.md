@@ -12,13 +12,13 @@ Download the latest release from [here](https://github.com/neailabs/pdf-editor/r
 
 # Compiling
 
-1. # Clone the repository
-   `git clone https://github.com/neailabs/pdf-editor`
+1. # Clone the repository<br>
+   `git clone https://github.com/neailabs/pdf-editor`<br>
    `cd pdf-editor`
 
 2. # Install dependencies
     
-    * Xcode Command Line Tools, tar, git, zip, unzip, curl, and pkg-config. It is recommended to install these dependencies via Homebrew, such as via a terminal command: 
+    * Xcode Command Line Tools, tar, git, zip, unzip, curl, and pkg-config. It is recommended to install these dependencies via Homebrew, such as via a terminal command:<br>
     `brew install zip unzip curl pkgconfig.`
 
     * [VCPKG](https://vcpkg.io/en/getting-started.html)<br>
