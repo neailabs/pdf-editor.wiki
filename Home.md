@@ -22,9 +22,9 @@ Download the latest release from [here](https://github.com/neailabs/pdf-editor/r
     `brew install zip unzip curl pkgconfig.`
 
     * [VCPKG](https://vcpkg.io/en/getting-started.html)
-    `git clone https://github.com/Microsoft/vcpkg.git`
-    `./vcpkg/bootstrap-vcpkg.sh -disableMetrics`
-    `VCPKG_ROOT=$(pwd)/vcpkg`
+    `git clone https://github.com/Microsoft/vcpkg.git
+    ./vcpkg/bootstrap-vcpkg.sh -disableMetrics
+    VCPKG_ROOT=$(pwd)/vcpkg`
 
 
 3. # Configure for Apple Silicon
